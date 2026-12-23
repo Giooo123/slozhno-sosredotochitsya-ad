@@ -81,7 +81,7 @@
 .header__theme-menu-button {
   display: block;
   min-inline-size: 70px;
-  padding: 1px 12px 3px;
+  padding: 2px 12px 4px;
   border: 1px solid transparent;
   background: transparent;
   color: var(--ui-color);
@@ -233,11 +233,7 @@
   }
 
   .content-section_with-sidebar {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-
-  .content-section_with-sidebar > .section-cards {
-    grid-column: 2 / -1;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
   }
 
   .content-section_factors {
@@ -295,6 +291,14 @@
 
   .header__theme-menu-list {
     flex-direction: row;
+  }
+
+  .content-section_with-sidebar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .content-section_with-sidebar > .section-cards {
+    grid-column: 2 / -1;
   }
 
   .factors__cards {

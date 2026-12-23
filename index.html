@@ -4,11 +4,22 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
     <title>Сложно сосредоточиться</title>
+    <link rel="icon" href="./images/favicon.ico" sizes="32x32" />
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./images/mobile-icon.png" />
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/dark.css" />
+    <link rel="stylesheet" href="./styles/light.css" />
     <script src="./scripts/script.js"></script>
   </head>
   <body class="page">
     <header class="header decorated-zone">
+      <span class="header__record" aria-hidden="true">REC</span>
       <nav class="header__theme-menu">
         <ul class="header__theme-menu-list">
           <li class="header__theme-menu-item">
@@ -35,6 +46,218 @@
           </li>
         </ul>
       </nav>
+      <h1 class="page-title header__title">no focus</h1>
+      <div class="header__description title-decor">
+        <p>Что делать, когда не можешь делать ничего</p>
+        <p>Или почему нам так сложно сконцентрироваться, особенно когда очень надо</p>
+      </div>
     </header>
+
+    <main class="content">
+      <section
+        class="content-section content-section_with-sidebar"
+        aria-labelledby="why"
+      >
+        <h2 class="section-title" id="why">Почему сосредоточиться так сложно</h2>
+        <div class="section-cards">
+          <article class="card">
+            <h3 class="card__title title-decor">Многозадачность</h3>
+            <p class="card__text">
+              Представьте, что вы читаете письмо, отвечаете на сообщения и одновременно
+              пытаетесь закончить работу. Кажется, что так можно успеть больше.
+              Однако наше внимание не распределяется между сложными задачами
+              равномерно: мы постоянно переключаемся с одной на другую. На каждое
+              такое переключение требуется время, чтобы вспомнить, на чём мы
+              остановились и что собирались делать дальше. Исследователи
+              <a class="text-link" href="https://doi.org/10.1037/0096-1523.27.4.763" target="_blank" rel="noopener noreferrer">описали</a>
+              эту особенность внимания как издержки переключения. Даже привычные
+              действия могут мешать друг другу, если оба требуют осознанного участия.
+              Поэтому чем больше дел мы открываем одновременно, тем сложнее
+              удерживать в голове детали и доводить начатое до конца.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Дофамин</h3>
+            <p class="card__text">
+              Когда мы ждём чего-то приятного, мозг обращает особое внимание
+              на сигналы возможной награды. Уведомление о новом сообщении или
+              интересная публикация обещают быстрое удовольствие, тогда как
+              результат долгой работы не всегда заметен сразу. Поэтому легко
+              отложить сложную задачу и проверить телефон, даже если на самом
+              деле ничего срочного не произошло.
+              Проблема не в том, что привычные маленькие радости вредны сами
+              по себе. Просто они конкурируют с делами, требующими времени
+              и усилий. Если всё время отвлекаться на новое, возвращаться
+              к исходной мысли становится всё труднее.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="content-section content-section_factors"
+        aria-labelledby="factors"
+      >
+        <h2 class="section-title" id="factors">Что снижает концентрацию внимания?</h2>
+        <div class="section-cards factors__cards">
+          <article class="card">
+            <h3 class="card__title title-decor">Многозадачность</h3>
+            <p class="card__text">
+              Когда приходится держать в голове сразу несколько дел,
+              внимание расходуется не только на саму работу, но и на её
+              организацию. Нужно помнить, кому вы ещё не ответили, какой
+              документ открыть и что проверить после этого. В результате
+              на главное остаётся меньше сил. Гораздо удобнее выбрать
+              одну задачу и отвести ей отдельный промежуток времени.
+              Так легче заметить, где возникла ошибка, и не потерять
+              мысль между очередными переключениями.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Еда</h3>
+            <p class="card__text">
+              Хороший обед тоже имеет отношение к тому, насколько удобно
+              нам работать. В процессе учёбы легко забыть о перерыве, а
+              потом обнаружить, что мысли всё чаще возвращаются к еде.
+              Регулярные приёмы пищи и возможность спокойно отдохнуть
+              помогают поддерживать привычный режим дня. Совсем не
+              обязательно искать особенные продукты: важно замечать,
+              когда организму требуется пауза, а не пытаться преодолеть
+              любой дискомфорт усилием воли.
+            </p>
+          </article>
+          <article class="card">
+            <h3 class="card__title title-decor">Гаджеты</h3>
+            <p class="card__text">
+              Телефон, лежащий рядом, может напомнить о десятках
+              незавершённых разговоров и новых событиях. Даже когда
+              уведомления отключены, рука иногда тянется к нему по
+              привычке. Прежде чем начать трудную работу, можно убрать
+              телефон с письменного стола, закрыть лишние вкладки и
+              оставить только те программы, которые действительно нужны.
+              Это не значит, что стоит отказываться от технологий:
+              достаточно устроить пространство так, чтобы оно помогало
+              заниматься выбранным делом, а не мешало ему.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section
+        class="content-section content-section_with-sidebar"
+        aria-labelledby="tips"
+      >
+        <h2 class="section-title" id="tips">
+          Как концентрироваться лучше, чем на золотую рыбку (то есть дольше трёх секунд)
+        </h2>
+        <div class="section-cards">
+          <h3 class="card__title title-decor">5 простых (на самом деле не очень) советов</h3>
+          <article class="card">
+            <h4 class="card__title card__title_regular title-decor">Представьте небо и облака</h4>
+            <p class="card__text">
+              Если мысли не дают начать работу, попробуйте ненадолго
+              остановиться. Представьте спокойное небо, по которому
+              медленно движутся облака. Пусть каждое отвлечение будет
+              отдельным облаком: вы можете заметить его, но вам не
+              нужно следовать за ним. Затем вернитесь к одному
+              небольшому действию, с которого можно продолжить дело.
+              Необязательно ждать состояния идеального спокойствия.
+              Внимание может возвращаться постепенно, по мере того
+              как вы занимаетесь конкретной задачей.
+            </p>
+          </article>
+          <article class="card">
+            <h4 class="card__title card__title_regular title-decor">Включите музыку</h4>
+            <p class="card__text">
+              Попробуйте подобрать звуки, которые помогают вам настроиться.
+              Кому-то удобнее работать в тишине, а кому-то — под спокойную
+              инструментальную музыку. Важно, чтобы она не перетягивала
+              внимание на себя. Если вы читаете или пишете текст,
+              песни со словами могут оказаться лишним источником информации.
+              Проверьте несколько вариантов и оставьте тот, с которым
+              вам действительно проще удерживать мысль.
+            </p>
+          </article>
+          <article class="card">
+            <h4 class="card__title card__title_regular title-decor">Прогуляйтесь</h4>
+            <p class="card__text">
+              Долгое пребывание за столом не всегда означает продуктивную работу.
+              Сделайте короткий перерыв: пройдитесь по улице или просто
+              поменяйте обстановку. Обратите внимание на то, что происходит
+              вокруг, вместо того чтобы продолжать решать задачу в голове.
+              Когда вернётесь, попробуйте сформулировать её заново и
+              определить следующий шаг. Иногда небольшой отдых помогает
+              взглянуть на знакомую проблему с другой стороны и заметить
+              решение, которое раньше ускользало.
+            </p>
+          </article>
+          <article class="card">
+            <h4 class="card__title card__title_regular title-decor">Хорошо ешьте</h4>
+            <p class="card__text">
+              Предусмотрите в расписании время для обычного обеда.
+              Если предстоит длинное занятие, удобнее заранее знать,
+              когда будет возможность отдохнуть, поесть и выпить воды.
+              Тогда не придётся постоянно прерываться и думать о том,
+              чего вам не хватает. Внимательно относитесь к своим
+              ощущениям и не требуйте от себя одинаковой
+              работоспособности на протяжении всего дня.
+            </p>
+          </article>
+          <article class="card">
+            <h4 class="card__title card__title_regular title-decor">Читайте</h4>
+            <p class="card__text">
+              Чтение — возможность уделить внимание одной истории или
+              цепочке рассуждений без постоянного переключения.
+              Возьмите книгу, которая вам интересна, и выделите
+              несколько минут на спокойное чтение. Если заметили,
+              что отвлеклись, вернитесь к последнему понятному
+              абзацу. После чтения можно попытаться своими словами
+              объяснить главную мысль. Так вы не просто пробежите
+              глазами текст, а сможете понять и запомнить его содержание.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="content-section gallery" aria-labelledby="gallery">
+        <h2 class="card__title title-decor" id="gallery">А можно в картинках?</h2>
+        <div class="gallery__images">
+          <img
+            class="gallery__image gallery__image_sunset"
+            src="./images/sunset.png"
+            alt="Розовый закат над морем и горами"
+            loading="lazy"
+          />
+          <img
+            class="gallery__image gallery__image_ice-cream"
+            src="./images/ice-cream.png"
+            alt="Котята и сладости в стаканчике мороженого"
+            loading="lazy"
+          />
+          <img
+            class="gallery__image gallery__image_tape"
+            src="./images/tape.png"
+            alt="Аудиокассета и наушники в фиолетовых тонах"
+            loading="lazy"
+          />
+          <img
+            class="gallery__image gallery__image_books"
+            src="./images/books.png"
+            alt="Стопка книг на розовом фоне"
+            loading="lazy"
+          />
+          <img
+            class="gallery__image gallery__image_street"
+            src="./images/street.png"
+            alt="Городская улица в розово-сиреневом свете"
+            loading="lazy"
+          />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer decorated-zone">
+      <h2 class="page-title footer__title">focus</h2>
+    </footer>
   </body>
 </html>
